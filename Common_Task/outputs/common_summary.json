@@ -1,0 +1,16 @@
+{
+  "random": {
+    "average_reward": -12.595784878984016,
+    "average_episode_length": 129.0,
+    "completion_rate": 0.0,
+    "collision_rate": 1.0,
+    "average_track_progress": 0.09931482433765856
+  },
+  "hill_climbing": {
+    "average_reward": 119.73865649925226,
+    "average_episode_length": 82.1,
+    "completion_rate": 1.0,
+    "collision_rate": 0.0,
+    "average_track_progress": 1.0
+  }
+}

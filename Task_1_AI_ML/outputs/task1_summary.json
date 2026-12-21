@@ -1,0 +1,33 @@
+{
+  "ES": {
+    "training_seconds": 29.898354616000233,
+    "generation": 35,
+    "steps": 105362,
+    "training_fitness": 120.51846354568933,
+    "average_reward": 120.33246901967341,
+    "average_episode_length": 73.9,
+    "completion_rate": 1.0,
+    "collision_rate": 0.0,
+    "average_track_progress": 1.0
+  },
+  "PPO-Scratch": {
+    "training_seconds": 161.8558623680001,
+    "steps": 105472,
+    "average_reward": 119.9840404604223,
+    "average_episode_length": 77.0,
+    "completion_rate": 1.0,
+    "collision_rate": 0.0,
+    "average_track_progress": 1.0
+  },
+  "ES\u2192PPO": {
+    "fine_tuning_seconds": 160.10247351399994,
+    "total_training_seconds": 190.00082813000017,
+    "total_steps": 210834,
+    "steps": 105472,
+    "average_reward": 120.11457283717161,
+    "average_episode_length": 76.8,
+    "completion_rate": 1.0,
+    "collision_rate": 0.0,
+    "average_track_progress": 1.0
+  }
+}
